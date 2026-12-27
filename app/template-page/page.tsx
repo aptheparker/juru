@@ -13,9 +13,9 @@ export default function TemplatePage() {
               pathname: "/board-page",
               query: { boardData: JSON.stringify(Template1) },
             }}
-            legacyBehavior
+            className="text-blue-500"
           >
-            <a className="text-blue-500">Start with Template 1</a>
+            Start with Template 1
           </Link>
         </li>
         <li>
@@ -24,9 +24,9 @@ export default function TemplatePage() {
               pathname: "/board-page",
               query: { boardData: JSON.stringify(Template2) },
             }}
-            legacyBehavior
+            className="text-blue-500"
           >
-            <a className="text-blue-500">Start with Template 2</a>
+            Start with Template 2
           </Link>
         </li>
       </ul>
